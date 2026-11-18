@@ -44,12 +44,12 @@ const AccessibilityWidget = () => {
     const toggleOpen = () => setIsOpen(!isOpen);
 
     return (
-        <div className="fixed top-[75%] md:top-1/2 left-0 z-[100] -translate-y-1/2 font-sans dir-rtl">
+        <div className="fixed top-1/3 md:top-1/2 right-0 z-[100] -translate-y-1/2 font-sans dir-rtl">
             {/* Toggle Button */}
             {!isOpen && (
                 <button
                     onClick={toggleOpen}
-                    className="bg-brand-text/95 backdrop-blur-sm text-white p-2 md:p-3 pr-3 md:pr-4 rounded-r-xl shadow-lg border border-white/10 hover:bg-slate-800 transition-colors flex items-center gap-2 group"
+                    className="bg-brand-text/95 backdrop-blur-sm text-white p-2 md:p-3 pl-3 md:pl-4 rounded-l-xl shadow-lg border border-white/10 hover:bg-slate-800 transition-colors flex items-center gap-2 group"
                     aria-label="פתח תפריט נגישות"
                 >
                     <Eye className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
@@ -70,11 +70,11 @@ const AccessibilityWidget = () => {
                         />
 
                         <motion.div
-                            initial={{ x: '-100%' }}
+                            initial={{ x: '100%' }}
                             animate={{ x: 0 }}
-                            exit={{ x: '-100%' }}
+                            exit={{ x: '100%' }}
                             transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                            className="absolute left-0 top-1/2 -translate-y-1/2 bg-white rounded-r-2xl shadow-2xl w-[90vw] max-w-[320px] overflow-hidden border border-gray-100 z-[100]"
+                            className="absolute right-0 top-1/2 -translate-y-1/2 bg-white rounded-l-2xl shadow-2xl w-[90vw] max-w-[320px] overflow-hidden border border-gray-100 z-[100]"
                         >
                             {/* Header */}
                             <div className="bg-brand-text text-white p-4 flex justify-between items-center">

@@ -14,7 +14,7 @@ const RatingModal = ({ isOpen, onClose }) => {
         // Construct WhatsApp message
         const phoneNumber = "972505728489"; // Sarel's number
         const stars = "⭐".repeat(rating);
-        const text = `היי שראל, רציתי לפרגן לך בדירוג של ${rating} כוכבים!
+        const text = `היי שראל חלפון, רציתי לפרגן לך בדירוג של ${rating} כוכבים!
 שם: ${name}
 דירוג: ${stars}
 המלצה: ${comment}
@@ -39,7 +39,7 @@ const RatingModal = ({ isOpen, onClose }) => {
                 </button>
 
                 <div className="text-center mb-6">
-                    <h3 className="text-2xl font-bold text-brand-text mb-2">דרג את שראל</h3>
+                    <h3 className="text-2xl font-bold text-brand-text mb-2">דרג את שראל חלפון</h3>
                     <p className="text-gray-500">נשמח לשמוע על החוויה שלך</p>
                 </div>
 
@@ -91,7 +91,7 @@ const RatingModal = ({ isOpen, onClose }) => {
                         type="submit"
                         className="w-full flex items-center justify-center gap-2 bg-brand-gold hover:bg-brand-gold/90 text-white font-bold py-3 px-6 rounded-xl transition-all transform hover:scale-[1.02] shadow-lg shadow-brand-gold/20"
                     >
-                        <span>שלח דירוג בווצאפ</span>
+                        <span>שלח דירוג בוואטסאפ</span>
                         <Send size={18} />
                     </button>
                 </form>

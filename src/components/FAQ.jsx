@@ -37,7 +37,7 @@ const faqs = [
     {
         id: 7,
         question: "כמה חתימות נדרשות כדי להתקדם?",
-        answer: "51 אחוז להסמכת נציגות ו 67 אחוז חתימות והערות אזהרה לקידום הפרויקט."
+        answer: "51% להסמכת נציגות דיירים ו-67% חתימות והערות אזהרה לקידום הפרויקט."
     },
     {
         id: 8,
@@ -99,7 +99,7 @@ const FAQ = () => {
     return (
         <section id="faq" className="py-24 bg-slate-50 relative overflow-hidden">
             <div className="container mx-auto px-4 max-w-4xl">
-                <center className="mb-12">
+                <div className="text-center mb-12">
                     <Reveal>
                         <h2 className="text-3xl md:text-5xl font-bold text-brand-text text-center mb-6">
                             שאלות <span className="text-brand-gold">ותשובות נפוצות</span>
@@ -110,7 +110,7 @@ const FAQ = () => {
                             כל מה שחשוב לדעת על תהליך הפינוי בינוי והליווי שלי.
                         </p>
                     </Reveal>
-                </center>
+                </div>
 
                 <div className="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
                     {faqs.map((faq, index) => (

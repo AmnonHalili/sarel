@@ -33,7 +33,7 @@ const Testimonials = () => {
     return (
         <section id="testimonials" className="py-24 bg-white relative overflow-hidden">
             <div className="container mx-auto px-4">
-                <center className="mb-16">
+                <div className="text-center mb-16">
                     <Reveal>
                         <h2 className="text-3xl md:text-5xl font-bold text-brand-text text-center mb-6">
                             מה אומרים <span className="text-brand-gold">הדיירים?</span>
@@ -44,7 +44,7 @@ const Testimonials = () => {
                             סיפורי ההצלחה של דיירים שבחרו לעבור את התהליך בביטחון ובשקט נפשי.
                         </p>
                     </Reveal>
-                </center>
+                </div>
 
                 <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-12">
                     {reviews.map((review, index) => (

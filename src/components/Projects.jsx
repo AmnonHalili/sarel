@@ -112,6 +112,8 @@ const Projects = () => {
                                     <img
                                         src={project.image}
                                         alt={`פרויקט ${project.address}`}
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                                     />
                                     <h3 className="absolute bottom-4 right-4 text-white text-2xl font-bold z-20 flex items-center gap-2">

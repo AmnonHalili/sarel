@@ -23,8 +23,8 @@ function App() {
       <MediaGallery />
       <USP />
       <Testimonials />
-      <Contact />
       <FAQ />
+      <Contact />
     </Layout>
   );
 }

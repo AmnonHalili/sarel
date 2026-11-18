@@ -12,8 +12,9 @@ const Header = () => {
         { label: 'ראשי', href: '#' },
         { label: 'מי אני', href: '#intro' },
         { label: 'התהליך', href: '#process' },
-        { label: 'פרויקטים נבחרים', href: '#projects' },
+        { label: 'פרויקטים', href: '#projects' },
         { label: 'למה לבחור בי', href: '#why-me' },
+        { label: 'שאלות נפוצות', href: '#faq' },
         { label: 'צור קשר', href: '#contact' },
     ];
 
@@ -24,11 +25,11 @@ const Header = () => {
                     <div className="flex items-center gap-3">
                         <img
                             src={sarelLogoCircle}
-                            alt="לוגו שראל ישראל חלפון"
+                            alt="לוגו שראל חלפון"
                             className="w-12 h-12 rounded-full object-cover border-2 border-brand-gold shadow-sm"
                         />
                         <div className="text-xl font-bold tracking-tight text-brand-text">
-                            שראל ישראל חלפון
+                            שראל חלפון
                         </div>
                     </div>
 
@@ -92,11 +93,11 @@ const Header = () => {
                                 <div className="flex items-center gap-3">
                                     <img
                                         src={sarelLogoCircle}
-                                        alt="לוגו שראל ישראל חלפון"
+                                        alt="לוגו שראל חלפון"
                                         className="w-10 h-10 rounded-full object-cover border-2 border-brand-gold shadow-sm"
                                     />
                                     <div className="text-lg font-bold text-brand-text">
-                                        שראל ישראל חלפון
+                                        שראל חלפון
                                     </div>
                                 </div>
                             </div>

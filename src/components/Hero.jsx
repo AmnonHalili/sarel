@@ -12,7 +12,8 @@ const Hero = () => {
             <div className="absolute inset-0 z-0 bg-white">
                 <img
                     src={sarelLogo}
-                    alt="לוגו Sarel - התחדשות עירונית"
+                    alt="לוגו שראל חלפון - מארגן דיירים"
+                    fetchPriority="high"
                     className="w-full h-full object-contain md:object-cover object-center scale-95 md:scale-90"
                 />
                 {/* Darker Overlay for better text readability */}
@@ -24,7 +25,7 @@ const Hero = () => {
                 <div className="space-y-6 md:space-y-8">
                     <FadeIn delay={0.2} direction="up" fullWidth>
                         <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold leading-tight text-white drop-shadow-xl">
-                            המייצג שלכם <br />
+                            המארגן שלכם <br />
                             <span className="text-brand-gold bg-clip-text">בפינוי בינוי</span> <br />
                             <span className="text-xl sm:text-2xl md:text-4xl font-light opacity-90 block mt-3 md:mt-4">מהרגע הראשון ועד המפתח.</span>
                         </h1>
@@ -32,7 +33,7 @@ const Hero = () => {
 
                     <FadeIn delay={0.4} direction="up" fullWidth>
                         <div className="max-w-3xl mx-auto text-center">
-                            <strong className="text-brand-gold font-bold block mb-4 text-2xl drop-shadow-md">שראל ישראל חלפון</strong>
+                            <strong className="text-brand-gold font-bold block mb-4 text-2xl drop-shadow-md">שראל חלפון</strong>
                             <p className="text-xl md:text-2xl text-gray-100 leading-relaxed font-light drop-shadow-md">
                                 מארגן דיירים שדואג לאינטרסים שלכם בלבד.
                             </p>

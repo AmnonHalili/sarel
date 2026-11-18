@@ -11,12 +11,12 @@ import conference4 from '../assets/projects/WhatsApp Image 2025-12-28 at 01.05.0
 
 const MediaGallery = () => {
     return (
-        <section className="py-24 bg-white relative overflow-hidden">
+        <section id="gallery" className="py-24 bg-white relative overflow-hidden">
             <div className="container mx-auto px-4">
-                <center className="mb-16">
+                <div className="text-center mb-16">
                     <Reveal>
                         <h2 className="text-3xl md:text-5xl font-bold text-brand-text text-center mb-6">
-                            שראל <span className="text-brand-gold">בשטח</span>
+                            שראל חלפון <span className="text-brand-gold">בשטח</span>
                         </h2>
                     </Reveal>
                     <Reveal delay={0.2}>
@@ -24,7 +24,7 @@ const MediaGallery = () => {
                             רגעים מתוך כנסים, מפגשי דיירים ועשייה יומיומית.
                         </p>
                     </Reveal>
-                </center>
+                </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
                     {/* New Images Section replacing Video */}
@@ -34,6 +34,8 @@ const MediaGallery = () => {
                                 <img
                                     src={newImage1}
                                     alt="מפגש דיירים 1"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
@@ -43,6 +45,8 @@ const MediaGallery = () => {
                                 <img
                                     src={newImage2}
                                     alt="מפגש דיירים 2"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
@@ -56,6 +60,8 @@ const MediaGallery = () => {
                                 <img
                                     src={conference2}
                                     alt="מפגש הסברה"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
@@ -65,6 +71,8 @@ const MediaGallery = () => {
                                 <img
                                     src={conference3}
                                     alt="סיור בשטח"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
@@ -74,6 +82,8 @@ const MediaGallery = () => {
                                 <img
                                     src={conference4}
                                     alt="פעילות בשטח"
+                                    loading="lazy"
+                                    decoding="async"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
