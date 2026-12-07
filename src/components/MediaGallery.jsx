@@ -3,11 +3,12 @@ import { Play } from 'lucide-react';
 import { FadeIn, Reveal } from './Reveal';
 
 // Import media
-import newImage1 from '../assets/media/new_image_1.jpeg';
-import newImage2 from '../assets/media/new_image_2.jpeg';
-import conference2 from '../assets/projects/WhatsApp Image 2025-12-28 at 00.34.44.jpeg';
-import conference3 from '../assets/projects/WhatsApp Image 2025-12-28 at 00.37.56.jpeg';
-import conference4 from '../assets/projects/WhatsApp Image 2025-12-28 at 01.05.06.jpeg';
+import newImage1 from '../assets/media/tenant-meeting-1.webp';
+import newImage2 from '../assets/media/tenant-meeting-2.webp';
+import conferenceStage from '../assets/media/conference-stage.webp';
+import conference2 from '../assets/media/field-meeting.webp';
+import conference3 from '../assets/media/field-tour.webp';
+import conference4 from '../assets/media/field-activity.webp';
 
 const MediaGallery = () => {
     return (
@@ -29,6 +30,17 @@ const MediaGallery = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
                     {/* New Images Section replacing Video */}
                     <div className="grid grid-cols-1 gap-4 h-full">
+                        <FadeIn delay={0.1} direction="right" className="h-72 md:h-auto">
+                            <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-100 h-full">
+                                <img
+                                    src={conferenceStage}
+                                    alt="שראל חלפון מרצה על הבמה בכנס התחדשות עירונית"
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="w-full h-full object-cover object-[60%_45%] hover:scale-105 transition-transform duration-700"
+                                />
+                            </div>
+                        </FadeIn>
                         <FadeIn delay={0.2} direction="right" className="h-48 md:h-auto">
                             <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-100 h-full">
                                 <img

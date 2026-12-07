@@ -1,67 +1,18 @@
 import React, { useState } from 'react';
-import { ChevronDown, ChevronUp, HelpCircle } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { FadeIn, Reveal } from './Reveal';
+import { ChevronDown } from 'lucide-react';
+import { motion as Motion, AnimatePresence } from 'framer-motion';
+import { Reveal } from './Reveal';
+import { faqs } from '../data/faqs';
 
-const faqs = [
-    {
-        id: 1,
-        question: "מי אתה ומה התפקיד שלך בפרויקט?",
-        answer: "אני מארגן דיירים שמוביל ומנהל פרויקטי פינוי בינוי מטעם הדיירים בלבד."
-    },
-    {
-        id: 2,
-        question: "מה הערך שאתה מביא לדיירים?",
-        answer: "ידע רחב וניסיון שמאחדים את הדיירים ומניעים תהליך מסודר ובטוח."
-    },
-    {
-        id: 3,
-        question: "האם אתה עובד עם יזם מסוים?",
-        answer: "לא, אני פועל באופן עצמאי והבחירה ביזם נעשית על ידי הדיירים והנציגות."
-    },
-    {
-        id: 4,
-        question: "מי מקבל את ההחלטות בפרויקט?",
-        answer: "הדיירים והנציגות הם מקבלי ההחלטות בכל שלב."
-    },
-    {
-        id: 5,
-        question: "איך נשמרים אמון ושקיפות לאורך הדרך?",
-        answer: "באמצעות תהליך ברור, עדכונים שוטפים וקבלת החלטות מול הדיירים בלבד."
-    },
-    {
-        id: 6,
-        question: "איך נבחר היזם בפרויקט?",
-        answer: "באמצעות מכרז יזמים וניהול משא ומתן, כאשר הנציגות בוחרת את החברה."
-    },
-    {
-        id: 7,
-        question: "כמה חתימות נדרשות כדי להתקדם?",
-        answer: "51% להסמכת נציגות דיירים ו-67% חתימות והערות אזהרה לקידום הפרויקט."
-    },
-    {
-        id: 8,
-        question: "למה לבחור בי כמארגן דיירים?",
-        answer: "כי ניסיון, ידע וניהול נכון יוצרים אחדות, שליטה ותוצאה טובה לדיירים."
-    },
-    {
-        id: 9,
-        question: "איך אתה מתוגמל על העבודה שלך?",
-        answer: "אני גובה עמלת ארגון מהיזם שנבחר על ידי הנציגות, ולא מהדיירים."
-    },
-    {
-        id: 10,
-        question: "מה המטרה שלך בתהליך?",
-        answer: "לעזור לאנשים לבנות סביבת מגורים נוחה, בטוחה ואיכותית לטווח ארוך."
-    }
-];
 
 const FAQItem = ({ faq, isOpen, toggleOpen }) => {
     return (
         <div className="border-b border-gray-100 last:border-0">
             <button
                 onClick={toggleOpen}
-                className="w-full text-right py-5 px-6 flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors focus:outline-none"
+                aria-expanded={isOpen}
+                aria-controls={`faq-answer-${faq.id}`}
+                className="w-full text-right py-5 px-6 flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-gold"
             >
                 <div className="flex items-center gap-3">
                     <span className="font-bold text-lg text-brand-text">{faq.question}</span>
@@ -72,7 +23,8 @@ const FAQItem = ({ faq, isOpen, toggleOpen }) => {
             </button>
             <AnimatePresence>
                 {isOpen && (
-                    <motion.div
+                    <Motion.div
+                        id={`faq-answer-${faq.id}`}
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
@@ -82,7 +34,7 @@ const FAQItem = ({ faq, isOpen, toggleOpen }) => {
                         <div className="px-6 pb-6 text-gray-600 leading-relaxed">
                             {faq.answer}
                         </div>
-                    </motion.div>
+                    </Motion.div>
                 )}
             </AnimatePresence>
         </div>
@@ -113,7 +65,7 @@ const FAQ = () => {
                 </div>
 
                 <div className="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
-                    {faqs.map((faq, index) => (
+                    {faqs.map((faq) => (
                         <FAQItem
                             key={faq.id}
                             faq={faq}

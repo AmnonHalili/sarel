@@ -1,6 +1,5 @@
 import React from 'react';
-import { Users, Handshake, Trophy, FileText, Hourglass } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { Users, Handshake, Trophy, FileText, Hourglass, PenLine } from 'lucide-react';
 import { FadeIn, Reveal } from './Reveal';
 
 const steps = [
@@ -9,7 +8,8 @@ const steps = [
         title: '1. התארגנות ראשונית ובחירת נציגות',
         bullets: [
             'קיום אסיפת דיירים ראשונה והסבר פוטנציאל.',
-            'בחירת נציגות רשמית ושיתוף פעולה.'
+            'בחירת נציגות רשמית ושיתוף פעולה.',
+            'הסמכת נציגות על ידי 51% מבעלי הבניין.'
         ],
         bottomLine: 'השורה התחתונה: כוח קבוצתי מאוחד.',
         icon: Users,
@@ -53,8 +53,8 @@ const steps = [
         id: 4,
         title: '4. חתימה על הסכם פינוי-בינוי וקידום תוכניות',
         bullets: [
-            'משא ומתן קשוח וקבלת ערבויות.',
-            'קידום ואישור תוכניות בנייה (תב"ע).'
+            'משא ומתן מול היזם על מתן תמורות וקבלת ערבויות.',
+            'הסכם סופי מוסכם מול עו"ד הדיירים והיזם הנבחר.'
         ],
         bottomLine: 'השורה התחתונה: הסכם מוגן משפטית.',
         icon: FileText,
@@ -66,7 +66,22 @@ const steps = [
     },
     {
         id: 5,
-        title: '5. קידום תוכניות ואישורים סטטוטוריים',
+        title: '5. חתימות על הסכם פינוי-בינוי והגעה לרוב הדרוש - 67%',
+        bullets: [
+            'חתימת הדיירים על ההסכם הסופי.',
+            'רישום הערת אזהרה בטאבו (ייפוי כוח נשמר אצל עו"ד הדיירים).'
+        ],
+        bottomLine: 'השורה התחתונה: רוב חוקי והגנה משפטית מלאה.',
+        icon: PenLine,
+        color: {
+            primary: 'bg-[#c0392b]',
+            border: 'border-[#c0392b]',
+            text: 'text-[#c0392b]'
+        }
+    },
+    {
+        id: 6,
+        title: '6. קידום תוכניות ואישורים סטטוטוריים',
         bullets: [
             'גיבוש והגשת תוכניות לוועדה המקומית והמחוזית.',
             'ביצוע תיקונים והתאמות מול גורמי התכנון.',
@@ -93,13 +108,13 @@ const Process = () => {
             }}></div>
 
             <div className="container mx-auto px-4 relative z-10">
-                <center className="mb-16">
+                <div className="mb-16 flex flex-col items-center">
                     <Reveal>
                         <h2 className="text-4xl md:text-5xl font-bold text-[#1e528b] text-center mb-6 drop-shadow-sm">
                             מתווה השלבים לקידום הפרויקט
                         </h2>
                     </Reveal>
-                </center>
+                </div>
 
                 <div className="max-w-4xl mx-auto space-y-24 md:space-y-16 mt-12 md:mt-0">
                     {steps.map((step, index) => {
@@ -132,7 +147,7 @@ const Process = () => {
                                             <ul className="text-gray-700 space-y-3 md:space-y-2 text-base md:text-lg font-medium">
                                                 {step.bullets.map((bullet, idx) => (
                                                     <li key={idx} className="flex items-start gap-2 md:gap-3">
-                                                        <span className={`mt-1 font-bold ${step.color.text}`}>*</span> 
+                                                        <span className={`mt-2.5 w-2 h-2 rounded-full shrink-0 ${step.color.primary}`} aria-hidden="true"></span>
                                                         <span>{bullet}</span>
                                                     </li>
                                                 ))}
@@ -161,7 +176,7 @@ const Process = () => {
                 <FadeIn delay={0.6}>
                     <div className="max-w-4xl mx-auto mt-16 p-6 bg-white border-2 border-gray-200 rounded-2xl text-center shadow-lg">
                         <p className="text-gray-800 text-lg font-bold">
-                            **שימו לב: כל השירותים ממומנים במלואם על ידי היזם שייבחר ע״י הדיירים – ללא שום עלות מצד הדיירים!
+                            שימו לב: כל השירותים ממומנים במלואם על ידי היזם שייבחר ע״י הדיירים – ללא שום עלות מצד הדיירים!
                         </p>
                     </div>
                 </FadeIn>

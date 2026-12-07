@@ -3,13 +3,13 @@ import { MapPin, Users, Activity } from 'lucide-react';
 import { FadeIn, Reveal } from './Reveal';
 
 // Import images
-import project1 from '../assets/projects/project1.jpg';
-import project2 from '../assets/projects/project2.jpg';
+import project1 from '../assets/projects/bar-kochba.webp';
+import project2 from '../assets/projects/bialik-8-12.webp';
 
-import bergsonImg from '../assets/projects/bergson.png';
-import project4 from '../assets/projects/WhatsApp Image 2025-12-28 at 00.25.02.jpeg';
-import project5 from '../assets/projects/project5.jpg';
-import project6 from '../assets/projects/project6.jpg';
+import bergsonImg from '../assets/projects/bergson.webp';
+import project4 from '../assets/projects/bialik.webp';
+import project5 from '../assets/projects/hananel.webp';
+import project6 from '../assets/projects/hida.webp';
 
 const projects = [
     {
@@ -18,9 +18,9 @@ const projects = [
         tenants: 32,
         role: "מארגן דיירים",
         status: "הושלם התהליך, קידום ברשויות",
-        stage: "שלב 5 | קידום להיתרים וביצוע",
+        stage: "שלב 6 | קידום להיתרים וביצוע",
         image: project1,
-        stageNumber: 5
+        stageNumber: 6
     },
     {
         id: 2,
@@ -28,9 +28,9 @@ const projects = [
         tenants: 36,
         role: "מארגן דיירים",
         status: "הושלם התהליך, קידום ברשויות",
-        stage: "שלב 5 | קידום להיתרים וביצוע",
+        stage: "שלב 6 | קידום להיתרים וביצוע",
         image: project2,
-        stageNumber: 5
+        stageNumber: 6
     },
     {
         id: 3,
@@ -38,19 +38,19 @@ const projects = [
         tenants: 36,
         role: "מארגן דיירים",
         status: "הושלם התהליך, קידום ברשויות",
-        stage: "שלב 5 | קידום להיתרים וביצוע",
+        stage: "שלב 6 | קידום להיתרים וביצוע",
         image: bergsonImg,
-        stageNumber: 5
+        stageNumber: 6
     },
     {
         id: 4,
         address: "ביאליק",
         tenants: 84,
         role: "מארגן דיירים",
-        status: "בחירת חברה יזמית",
-        stage: "שלב 4 | חתימה על הסכם יזם",
+        status: "הושלם התהליך, קידום ברשויות",
+        stage: "שלב 6 | קידום להיתרים וביצוע",
         image: project4,
-        stageNumber: 4
+        stageNumber: 6
     },
     {
         id: 5,
@@ -65,18 +65,19 @@ const projects = [
     {
         id: 6,
         address: 'חיד"א',
-        tenants: 180,
+        tenants: 184,
         role: "מארגן דיירים",
-        status: "בחירת נציגות דיירים",
-        stage: "שלב 3 | מכרז יזמים ומשא ומתן",
+        status: "החתמת דיירים על ההסכם",
+        stage: "שלב 5 | חתימות והגעה לרוב של 67%",
         image: project6,
-        stageNumber: 3
+        stageNumber: 5
     }
 ];
 
 const getStageColor = (stage) => {
     switch (stage) {
-        case 5: return "bg-green-100 text-green-700 border-green-200";
+        case 6: return "bg-green-100 text-green-700 border-green-200";
+        case 5: return "bg-purple-100 text-purple-700 border-purple-200";
         case 4: return "bg-blue-100 text-blue-700 border-blue-200";
         case 3: return "bg-teal-100 text-teal-700 border-teal-200";
         case 2: return "bg-orange-100 text-orange-700 border-orange-200";
@@ -89,7 +90,7 @@ const Projects = () => {
         <section id="projects" className="py-24 bg-slate-50 relative overflow-hidden">
 
             <div className="container mx-auto px-4">
-                <center className="mb-16">
+                <div className="mb-16 flex flex-col items-center">
                     <Reveal>
                         <h2 className="text-3xl md:text-5xl font-bold text-brand-text text-center mb-6">
                             פרויקטים <span className="text-brand-gold">בהתחדשות עירונית</span>
@@ -100,7 +101,7 @@ const Projects = () => {
                             תמונת מצב עדכנית של הפרויקטים שאני מלווה בשטח.
                         </p>
                     </Reveal>
-                </center>
+                </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {projects.map((project, index) => (

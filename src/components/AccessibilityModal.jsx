@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { X, Check } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion as Motion, AnimatePresence } from 'framer-motion';
 
 const AccessibilityModal = ({ isOpen, onClose }) => {
     // Prevent scrolling when modal is open
@@ -21,7 +21,7 @@ const AccessibilityModal = ({ isOpen, onClose }) => {
         <AnimatePresence>
             <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 text-brand-text">
                 {/* Backdrop */}
-                <motion.div
+                <Motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
@@ -30,7 +30,7 @@ const AccessibilityModal = ({ isOpen, onClose }) => {
                 />
 
                 {/* Modal Content */}
-                <motion.div
+                <Motion.div
                     initial={{ scale: 0.95, opacity: 0, y: 20 }}
                     animate={{ scale: 1, opacity: 1, y: 0 }}
                     exit={{ scale: 0.95, opacity: 0, y: 20 }}
@@ -121,7 +121,7 @@ const AccessibilityModal = ({ isOpen, onClose }) => {
                             תאריך עדכון הצהרה: {new Date().toLocaleDateString('he-IL')}
                         </div>
                     </div>
-                </motion.div>
+                </Motion.div>
             </div>
         </AnimatePresence>
     );

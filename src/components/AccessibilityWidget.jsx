@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Eye, Type, ZoomIn, ZoomOut, Sun, Link, X, Loader, Sliders } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion as Motion, AnimatePresence } from 'framer-motion';
 
 const AccessibilityWidget = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -61,7 +61,7 @@ const AccessibilityWidget = () => {
             <AnimatePresence>
                 {isOpen && (
                     <>
-                        <motion.div
+                        <Motion.div
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
@@ -69,7 +69,7 @@ const AccessibilityWidget = () => {
                             onClick={toggleOpen}
                         />
 
-                        <motion.div
+                        <Motion.div
                             initial={{ x: '100%' }}
                             animate={{ x: 0 }}
                             exit={{ x: '100%' }}
@@ -175,7 +175,7 @@ const AccessibilityWidget = () => {
                                     איפוס הגדרות
                                 </button>
                             </div>
-                        </motion.div>
+                        </Motion.div>
                     </>
                 )}
             </AnimatePresence>

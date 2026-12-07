@@ -1,7 +1,7 @@
 import React from 'react';
 import { ShieldCheck, Scale, Users } from 'lucide-react';
 import { FadeIn, Reveal } from './Reveal';
-import sarelPortrait from '../assets/sarel-portrait.png';
+import sarelPortrait from '../assets/sarel-portrait.webp';
 
 const Intro = () => {
     return (

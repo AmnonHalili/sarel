@@ -77,7 +77,7 @@ const Testimonials = () => {
                     ))}
                 </div>
 
-                <center>
+                <div className="flex justify-center">
                     <Reveal delay={0.4}>
                         <button
                             onClick={() => setIsRatingModalOpen(true)}
@@ -87,7 +87,7 @@ const Testimonials = () => {
                             הוסף את ההמלצה שלך
                         </button>
                     </Reveal>
-                </center>
+                </div>
             </div>
 
             <RatingModal

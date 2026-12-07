@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, Phone, X } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
-import sarelLogoCircle from '../assets/media/sharel-logo-new.jpeg';
+import { motion as Motion, AnimatePresence } from 'framer-motion';
+import sarelLogoCircle from '../assets/media/logo-sm.webp';
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -65,7 +65,7 @@ const Header = () => {
                 {isMenuOpen && (
                     <>
                         {/* Backdrop */}
-                        <motion.div
+                        <Motion.div
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
@@ -74,7 +74,7 @@ const Header = () => {
                         />
 
                         {/* Drawer */}
-                        <motion.div
+                        <Motion.div
                             initial={{ x: '100%' }}
                             animate={{ x: 0 }}
                             exit={{ x: '100%' }}
@@ -129,7 +129,7 @@ const Header = () => {
                                     </a>
                                 </div>
                             </nav>
-                        </motion.div>
+                        </Motion.div>
                     </>
                 )}
             </AnimatePresence>
