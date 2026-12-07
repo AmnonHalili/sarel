@@ -87,7 +87,7 @@ const projects = [
     },
     {
         id: 8,
-        address: "הצופים 2/10",
+        address: "הצופים 2–10",
         tenants: 55,
         role: "מארגן דיירים",
         status: "מינוי אנשי מקצוע מטעם הדיירים",
@@ -97,7 +97,7 @@ const projects = [
     },
     {
         id: 9,
-        address: "דוד רזיאל 16",
+        address: "דוד רזיאל 16–32",
         tenants: 99,
         role: "מארגן דיירים",
         status: "התארגנות ראשונית ובחירת נציגות",
