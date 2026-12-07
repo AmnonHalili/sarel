@@ -1,6 +1,16 @@
 import React, { useState, useEffect } from 'react';
-import { Accessibility, Type, ZoomIn, ZoomOut, Sun, Link, X, Loader, Sliders } from 'lucide-react';
+import { Type, ZoomIn, ZoomOut, Sun, Link, X, Loader } from 'lucide-react';
 import { motion as Motion, AnimatePresence } from 'framer-motion';
+
+/* the international symbol of access: a figure with open arms inside a ring */
+const AccessIcon = ({ className = '' }) => (
+    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
+        <circle cx="16" cy="16" r="14" stroke="currentColor" strokeWidth="1.6" opacity="0.55" />
+        <circle cx="16" cy="8.6" r="2.3" fill="currentColor" />
+        <path d="M8.5 12.2c2.4.7 4.9 1.1 7.5 1.1s5.1-.4 7.5-1.1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <path d="M16 13.4v5.2M16 18.6l-3 6M16 18.6l3 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+);
 
 const AccessibilityWidget = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -49,10 +59,12 @@ const AccessibilityWidget = () => {
             {!isOpen && (
                 <button
                     onClick={toggleOpen}
-                    className="w-14 h-14 md:w-16 md:h-16 bg-brand-text/95 backdrop-blur-sm text-white rounded-full shadow-2xl border-2 border-white hover:bg-slate-800 hover:scale-110 transition-all flex items-center justify-center"
+                    className="group relative w-14 h-14 md:w-[60px] md:h-[60px] rounded-full p-[2px] bg-gradient-to-br from-[#e8c891] via-brand-gold to-[#8a6a3f] shadow-[0_8px_24px_rgba(15,23,42,0.35)] hover:shadow-[0_10px_30px_rgba(193,155,108,0.45)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-gold/50"
                     aria-label="פתח תפריט נגישות"
                 >
-                    <Accessibility className="w-7 h-7 md:w-8 md:h-8" />
+                    <span className="flex w-full h-full items-center justify-center rounded-full bg-gradient-to-b from-[#1e293b] to-[#0f172a] text-[#e8c891] group-hover:text-white transition-colors duration-300">
+                        <AccessIcon className="w-8 h-8 md:w-9 md:h-9" />
+                    </span>
                 </button>
             )}
 
@@ -76,9 +88,9 @@ const AccessibilityWidget = () => {
                             className="absolute right-0 bottom-0 origin-bottom-right bg-white rounded-2xl shadow-2xl w-[90vw] max-w-[320px] overflow-hidden border border-gray-100 z-[100]"
                         >
                             {/* Header */}
-                            <div className="bg-brand-text text-white p-4 flex justify-between items-center">
+                            <div className="bg-gradient-to-b from-[#1e293b] to-[#0f172a] text-white p-4 flex justify-between items-center border-b-2 border-brand-gold">
                                 <h3 className="font-bold flex items-center gap-2">
-                                    <Sliders className="w-5 h-5" />
+                                    <AccessIcon className="w-6 h-6 text-[#e8c891]" />
                                     תפריט נגישות
                                 </h3>
                                 <button onClick={toggleOpen} className="hover:bg-white/20 p-1 rounded-full transition-colors">

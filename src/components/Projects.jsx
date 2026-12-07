@@ -10,6 +10,9 @@ import bergsonImg from '../assets/projects/bergson.webp';
 import project4 from '../assets/projects/bialik.webp';
 import project5 from '../assets/projects/hananel.webp';
 import project6 from '../assets/projects/hida.webp';
+import project7 from '../assets/projects/givati.webp';
+import project8 from '../assets/projects/hatzofim.webp';
+import project9 from '../assets/projects/david-raziel.webp';
 
 const projects = [
     {
@@ -71,6 +74,36 @@ const projects = [
         stage: "שלב 4 | מכרז יזמים ומשא ומתן",
         image: project5,
         stageNumber: 4
+    },
+    {
+        id: 7,
+        address: "גבעתי 2",
+        tenants: 24,
+        role: "מארגן דיירים",
+        status: "מינוי אנשי מקצוע מטעם הדיירים",
+        stage: "שלב 2 | מינוי אנשי מקצוע",
+        image: project7,
+        stageNumber: 2
+    },
+    {
+        id: 8,
+        address: "הצופים 2/10",
+        tenants: 55,
+        role: "מארגן דיירים",
+        status: "מינוי אנשי מקצוע מטעם הדיירים",
+        stage: "שלב 2 | מינוי אנשי מקצוע",
+        image: project8,
+        stageNumber: 2
+    },
+    {
+        id: 9,
+        address: "דוד רזיאל 16",
+        tenants: 99,
+        role: "מארגן דיירים",
+        status: "התארגנות ראשונית ובחירת נציגות",
+        stage: "שלב 1 | התארגנות ובחירת נציגות",
+        image: project9,
+        stageNumber: 1
     }
 ];
 
@@ -81,6 +114,7 @@ const getStageColor = (stage) => {
         case 4: return "bg-blue-100 text-blue-700 border-blue-200";
         case 3: return "bg-teal-100 text-teal-700 border-teal-200";
         case 2: return "bg-orange-100 text-orange-700 border-orange-200";
+        case 1: return "bg-amber-100 text-amber-800 border-amber-200";
         default: return "bg-gray-100 text-gray-700 border-gray-200";
     }
 };
