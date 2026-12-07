@@ -8,6 +8,20 @@ const Intro = () => {
         <section id="intro" className="py-16 md:py-24 bg-white relative overflow-hidden">
             <div className="container mx-auto px-6 max-w-6xl relative z-10">
 
+                {/* Tagline (moved from hero) */}
+                <Reveal width="100%">
+                    <div className="max-w-3xl mx-auto text-center mb-16 md:mb-24">
+                        <p className="text-2xl md:text-4xl font-light text-brand-text">מהרגע הראשון ועד המפתח.</p>
+                        <strong className="text-brand-gold font-bold block mt-6 mb-4 text-2xl md:text-3xl">שראל חלפון</strong>
+                        <p className="text-xl md:text-2xl text-gray-600 leading-relaxed font-light">
+                            מארגן דיירים שדואג לאינטרסים שלכם בלבד.
+                        </p>
+                        <p className="text-xl md:text-2xl text-gray-600 leading-relaxed font-light mt-2">
+                            מקסימום תמורה, ביטחון מלא ושקט נפשי.
+                        </p>
+                    </div>
+                </Reveal>
+
                 <div className="grid md:grid-cols-2 gap-12 items-center">
 
                     {/* Text Content */}

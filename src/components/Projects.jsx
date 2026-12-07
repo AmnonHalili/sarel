@@ -53,16 +53,6 @@ const projects = [
         stageNumber: 6
     },
     {
-        id: 5,
-        address: "חננאל",
-        tenants: 18,
-        role: "מארגן דיירים",
-        status: "בחירת חברה יזמית",
-        stage: "שלב 4 | מכרז יזמים ומשא ומתן",
-        image: project5,
-        stageNumber: 4
-    },
-    {
         id: 6,
         address: 'חיד"א',
         tenants: 184,
@@ -71,6 +61,16 @@ const projects = [
         stage: "שלב 5 | חתימות והגעה לרוב של 67%",
         image: project6,
         stageNumber: 5
+    },
+    {
+        id: 5,
+        address: "חננאל",
+        tenants: 18,
+        role: "מארגן דיירים",
+        status: "בחירת חברה יזמית",
+        stage: "שלב 4 | מכרז יזמים ומשא ומתן",
+        image: project5,
+        stageNumber: 4
     }
 ];
 
