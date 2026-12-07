@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, Scale, Users } from 'lucide-react';
+import { ShieldCheck, Scale, Users, ChevronLeft } from 'lucide-react';
 import { FadeIn, Reveal } from './Reveal';
 import sarelPortrait from '../assets/sarel-portrait.webp';
 
@@ -8,17 +8,29 @@ const Intro = () => {
         <section id="intro" className="py-16 md:py-24 bg-white relative overflow-hidden">
             <div className="container mx-auto px-6 max-w-6xl relative z-10">
 
-                {/* Tagline (moved from hero) */}
+                {/* Headline, tagline and CTA (moved from hero) */}
                 <Reveal width="100%">
                     <div className="max-w-3xl mx-auto text-center mb-16 md:mb-24">
-                        <p className="text-2xl md:text-4xl font-light text-brand-text">מהרגע הראשון ועד המפתח.</p>
-                        <strong className="text-brand-gold font-bold block mt-6 mb-4 text-2xl md:text-3xl">שראל חלפון</strong>
+                        <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold leading-tight text-brand-text">
+                            המארגן שלכם <span className="text-brand-gold block sm:inline">בפינוי בינוי</span>
+                        </h1>
+                        <p className="text-2xl md:text-4xl font-light text-brand-text mt-4">מהרגע הראשון ועד המפתח.</p>
+                        <strong className="text-brand-gold font-bold block mt-8 mb-4 text-2xl md:text-3xl">שראל חלפון</strong>
                         <p className="text-xl md:text-2xl text-gray-600 leading-relaxed font-light">
                             מארגן דיירים שדואג לאינטרסים שלכם בלבד.
                         </p>
                         <p className="text-xl md:text-2xl text-gray-600 leading-relaxed font-light mt-2">
                             מקסימום תמורה, ביטחון מלא ושקט נפשי.
                         </p>
+                        <div className="pt-10 flex justify-center">
+                            <a
+                                href="#contact"
+                                className="inline-flex items-center gap-3 bg-brand-gold text-white font-bold text-lg md:text-xl px-8 md:px-10 py-4 md:py-5 rounded-full shadow-[0_0_30px_rgba(193,155,108,0.4)] hover:shadow-[0_0_40px_rgba(193,155,108,0.6)] hover:bg-brand-goldHover transition-all transform hover:-translate-y-1"
+                            >
+                                לקביעת פגישת היכרות ללא התחייבות
+                                <ChevronLeft className="w-6 h-6" />
+                            </a>
+                        </div>
                     </div>
                 </Reveal>
 

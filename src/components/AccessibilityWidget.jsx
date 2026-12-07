@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Eye, Type, ZoomIn, ZoomOut, Sun, Link, X, Loader, Sliders } from 'lucide-react';
+import { Accessibility, Type, ZoomIn, ZoomOut, Sun, Link, X, Loader, Sliders } from 'lucide-react';
 import { motion as Motion, AnimatePresence } from 'framer-motion';
 
 const AccessibilityWidget = () => {
@@ -44,16 +44,15 @@ const AccessibilityWidget = () => {
     const toggleOpen = () => setIsOpen(!isOpen);
 
     return (
-        <div className="fixed top-1/3 md:top-1/2 right-0 z-[100] -translate-y-1/2 font-sans dir-rtl">
+        <div className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-[100] font-sans dir-rtl">
             {/* Toggle Button */}
             {!isOpen && (
                 <button
                     onClick={toggleOpen}
-                    className="bg-brand-text/95 backdrop-blur-sm text-white p-2 md:p-3 pl-3 md:pl-4 rounded-l-xl shadow-lg border border-white/10 hover:bg-slate-800 transition-colors flex items-center gap-2 group"
+                    className="w-14 h-14 md:w-16 md:h-16 bg-brand-text/95 backdrop-blur-sm text-white rounded-full shadow-2xl border-2 border-white hover:bg-slate-800 hover:scale-110 transition-all flex items-center justify-center"
                     aria-label="פתח תפריט נגישות"
                 >
-                    <Eye className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
-                    <span className="text-[10px] md:text-xs font-bold">נגישות</span>
+                    <Accessibility className="w-7 h-7 md:w-8 md:h-8" />
                 </button>
             )}
 
@@ -70,11 +69,11 @@ const AccessibilityWidget = () => {
                         />
 
                         <Motion.div
-                            initial={{ x: '100%' }}
-                            animate={{ x: 0 }}
-                            exit={{ x: '100%' }}
+                            initial={{ opacity: 0, y: 20, scale: 0.95 }}
+                            animate={{ opacity: 1, y: 0, scale: 1 }}
+                            exit={{ opacity: 0, y: 20, scale: 0.95 }}
                             transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                            className="absolute right-0 top-1/2 -translate-y-1/2 bg-white rounded-l-2xl shadow-2xl w-[90vw] max-w-[320px] overflow-hidden border border-gray-100 z-[100]"
+                            className="absolute right-0 bottom-0 origin-bottom-right bg-white rounded-2xl shadow-2xl w-[90vw] max-w-[320px] overflow-hidden border border-gray-100 z-[100]"
                         >
                             {/* Header */}
                             <div className="bg-brand-text text-white p-4 flex justify-between items-center">
