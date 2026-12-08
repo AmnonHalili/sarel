@@ -5,6 +5,7 @@ import Intro from './components/Intro';
 import Vision from './components/Vision';
 import Projects from './components/Projects';
 import Process from './components/Process';
+import TenantRights from './components/TenantRights';
 import USP from './components/USP';
 import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
@@ -19,6 +20,7 @@ function App() {
       <Intro />
       <Vision />
       <Process />
+      <TenantRights />
       <Projects />
       <MediaGallery />
       <USP />
